@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run *)",
+      "Bash(timeout *)",
+      "Bash(curl *)",
+      "Bash(findstr *)",
+      "Bash(mkdir *)",
+      "Bash(taskkill *)"
+    ]
+  },
+  "$version": 3
+}

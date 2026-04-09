@@ -20,32 +20,32 @@ const HeroDetail = () => {
 
   return (
     <div className="detail-container">
-      <Sidebar 
-        heroName={heroData.name} 
-        role={heroData.role} 
-        image={heroData.image} 
+      <Sidebar
+        heroName={heroData.name}
+        role={heroData.role}
+        image={heroData.image}
       />
 
       <main className="content-main">
         <nav className="tab-menu">
-          <span 
-            className={activeTab === 'SKILLS' ? 'active' : ''} 
+          <span
+            className={activeTab === 'SKILLS' ? 'active' : ''}
             onClick={() => setActiveTab('SKILLS')}
           >SKILLS</span>
-          <span 
-            className={activeTab === 'COUNTERS' ? 'active' : ''} 
+          <span
+            className={activeTab === 'COUNTERS' ? 'active' : ''}
             onClick={() => setActiveTab('COUNTERS')}
           >COUNTERS</span>
         </nav>
 
         {activeTab === 'SKILLS' && (
-          <SkillSection 
-            skills={heroData.skills} 
-            activeSkill={activeSkill} 
-            setActiveSkill={setActiveSkill} 
+          <SkillSection
+            skills={heroData.skills}
+            activeSkill={activeSkill}
+            setActiveSkill={setActiveSkill}
           />
         )}
-        
+
         {activeTab === 'COUNTERS' && (
           <div className="fade-in" style={{color: '#fff'}}>Konten Counter akan muncul di sini.</div>
         )}
